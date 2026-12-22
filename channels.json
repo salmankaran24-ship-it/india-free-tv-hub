@@ -1,0 +1,872 @@
+[
+  {
+    "id": "dd-national-in",
+    "name": "DD National",
+    "category": "General",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddnational.pc.cdn.bitgravity.com/ddnational/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#f97316"
+  },
+  {
+    "id": "dd-bharati-in",
+    "name": "DD Bharati",
+    "category": "General",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddbharati.pc.cdn.bitgravity.com/ddbharati/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#ea580c"
+  },
+  {
+    "id": "dd-kisan-in",
+    "name": "DD Kisan",
+    "category": "General",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddkisan.pc.cdn.bitgravity.com/ddkisan/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#16a34a"
+  },
+  {
+    "id": "dd-retro-in",
+    "name": "DD Retro",
+    "category": "General",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddretro.pc.cdn.bitgravity.com/ddretro/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#d97706"
+  },
+  {
+    "id": "sansad-tv-1-in",
+    "name": "Sansad TV 1",
+    "category": "General",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://hls.media.nic.in/hls/live/2003910/rstv/master.m3u8",
+    "logo": "",
+    "accent": "#0f766e"
+  },
+  {
+    "id": "sansad-tv-2-in",
+    "name": "Sansad TV 2",
+    "category": "General",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://hls.media.nic.in/hls/live/2003911/lstv/master.m3u8",
+    "logo": "",
+    "accent": "#14b8a6"
+  },
+  {
+    "id": "dd-urdu-in",
+    "name": "DD Urdu",
+    "category": "General",
+    "country": "India",
+    "language": "Urdu",
+    "streamUrl": "https://ddurdu.pc.cdn.bitgravity.com/ddurdu/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#059669"
+  },
+  {
+    "id": "dd-podhigai-in",
+    "name": "DD Podhigai (Tamil)",
+    "category": "General",
+    "country": "India",
+    "language": "Tamil",
+    "streamUrl": "https://ddpodhigai.pc.cdn.bitgravity.com/ddpodhigai/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#0284c7"
+  },
+  {
+    "id": "dd-saptagiri-in",
+    "name": "DD Saptagiri (Telugu)",
+    "category": "General",
+    "country": "India",
+    "language": "Telugu",
+    "streamUrl": "https://ddsaptagiri.pc.cdn.bitgravity.com/ddsaptagiri/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#2563eb"
+  },
+  {
+    "id": "dd-yadagiri-in",
+    "name": "DD Yadagiri (Telugu)",
+    "category": "General",
+    "country": "India",
+    "language": "Telugu",
+    "streamUrl": "https://ddyadagiri.pc.cdn.bitgravity.com/ddyadagiri/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#3b82f6"
+  },
+  {
+    "id": "dd-malayalam-in",
+    "name": "DD Malayalam",
+    "category": "General",
+    "country": "India",
+    "language": "Malayalam",
+    "streamUrl": "https://ddmalayalam.pc.cdn.bitgravity.com/ddmalayalam/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#0d9488"
+  },
+  {
+    "id": "dd-chandana-in",
+    "name": "DD Chandana (Kannada)",
+    "category": "General",
+    "country": "India",
+    "language": "Kannada",
+    "streamUrl": "https://ddchandana.pc.cdn.bitgravity.com/ddchandana/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#ca8a04"
+  },
+  {
+    "id": "dd-bangla-in",
+    "name": "DD Bangla",
+    "category": "General",
+    "country": "India",
+    "language": "Bengali",
+    "streamUrl": "https://ddbangla.pc.cdn.bitgravity.com/ddbangla/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#e11d48"
+  },
+  {
+    "id": "dd-sahyadri-in",
+    "name": "DD Sahyadri (Marathi)",
+    "category": "General",
+    "country": "India",
+    "language": "Marathi",
+    "streamUrl": "https://ddsahyadri.pc.cdn.bitgravity.com/ddsahyadri/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#f59e0b"
+  },
+  {
+    "id": "dd-punjabi-in",
+    "name": "DD Punjabi",
+    "category": "General",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://ddpunjabi.pc.cdn.bitgravity.com/ddpunjabi/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#d946ef"
+  },
+  {
+    "id": "dd-girnar-in",
+    "name": "DD Girnar (Gujarati)",
+    "category": "General",
+    "country": "India",
+    "language": "Gujarati",
+    "streamUrl": "https://ddgirnar.pc.cdn.bitgravity.com/ddgirnar/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#84cc16"
+  },
+  {
+    "id": "dd-odia-in",
+    "name": "DD Odia",
+    "category": "General",
+    "country": "India",
+    "language": "Odia",
+    "streamUrl": "https://ddodia.pc.cdn.bitgravity.com/ddodia/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#06b6d4"
+  },
+  {
+    "id": "dd-assam-in",
+    "name": "DD Assam",
+    "category": "General",
+    "country": "India",
+    "language": "Assamese",
+    "streamUrl": "https://ddassam.pc.cdn.bitgravity.com/ddassam/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#10b981"
+  },
+  {
+    "id": "dd-news-in",
+    "name": "DD News",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddnews.pc.cdn.bitgravity.com/ddnews/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#e11d48"
+  },
+  {
+    "id": "dd-india-in",
+    "name": "DD India",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://ddindia.pc.cdn.bitgravity.com/ddindia/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#dc2626"
+  },
+  {
+    "id": "ndtv-24x7-in",
+    "name": "NDTV 24x7",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
+    "logo": "",
+    "accent": "#b91c1c"
+  },
+  {
+    "id": "ndtv-india-in",
+    "name": "NDTV India",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8",
+    "logo": "",
+    "accent": "#ef4444"
+  },
+  {
+    "id": "india-today-in",
+    "name": "India Today",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
+    "logo": "",
+    "accent": "#c2410c"
+  },
+  {
+    "id": "aaj-tak-in",
+    "name": "Aaj Tak",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8",
+    "logo": "",
+    "accent": "#be123c"
+  },
+  {
+    "id": "wion-in",
+    "name": "WION",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8",
+    "logo": "",
+    "accent": "#ea580c"
+  },
+  {
+    "id": "abp-news-in",
+    "name": "ABP News",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://abplivetv.akamaized.net/hls/live/2043010/hindi/master.m3u8",
+    "logo": "",
+    "accent": "#dc2626"
+  },
+  {
+    "id": "india-tv-in",
+    "name": "India TV",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8",
+    "logo": "",
+    "accent": "#b91c1c"
+  },
+  {
+    "id": "tv9-bharatvarsh-in",
+    "name": "TV9 Bharatvarsh",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtq/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#f97316"
+  },
+  {
+    "id": "cnn-news18-in",
+    "name": "CNN-News18",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#ef4444"
+  },
+  {
+    "id": "news18-india-in",
+    "name": "News18 India",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#dc2626"
+  },
+  {
+    "id": "cnbc-tv18-in",
+    "name": "CNBC-TV18",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#0284c7"
+  },
+  {
+    "id": "good-news-today-in",
+    "name": "Good News Today",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://gntlive-amd.akamaized.net/hls/live/2040376/gnt/gntlive/live_720p/chunks.m3u8",
+    "logo": "",
+    "accent": "#0891b2"
+  },
+  {
+    "id": "mirror-now-in",
+    "name": "Mirror Now",
+    "category": "News",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://timesnow-live.akamaized.net/hls/live/2017240/mirrornow/index.m3u8",
+    "logo": "",
+    "accent": "#3b82f6"
+  },
+  {
+    "id": "times-now-navbharat-in",
+    "name": "Times Now Navbharat",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://timesnow-live.akamaized.net/hls/live/2017241/tnnb/index.m3u8",
+    "logo": "",
+    "accent": "#2563eb"
+  },
+  {
+    "id": "puthiya-thalaimurai-in",
+    "name": "Puthiya Thalaimurai",
+    "category": "News",
+    "country": "India",
+    "language": "Tamil",
+    "streamUrl": "https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8",
+    "logo": "",
+    "accent": "#dc2626"
+  },
+  {
+    "id": "news18-tamil-nadu-in",
+    "name": "News18 Tamil Nadu",
+    "category": "News",
+    "country": "India",
+    "language": "Tamil",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#0369a1"
+  },
+  {
+    "id": "tv9-telugu-in",
+    "name": "TV9 Telugu",
+    "category": "News",
+    "country": "India",
+    "language": "Telugu",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmg/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#ea580c"
+  },
+  {
+    "id": "asianet-news-in",
+    "name": "Asianet News",
+    "category": "News",
+    "country": "India",
+    "language": "Malayalam",
+    "streamUrl": "https://vidcdn.vidgyor.com/asianetnews-origin/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#0284c7"
+  },
+  {
+    "id": "twentyfour-news-in",
+    "name": "24 News",
+    "category": "News",
+    "country": "India",
+    "language": "Malayalam",
+    "streamUrl": "https://segment.yuppcdn.net/110322/channel24/playlist.m3u8",
+    "logo": "",
+    "accent": "#0ea5e9"
+  },
+  {
+    "id": "news18-kerala-in",
+    "name": "News18 Kerala",
+    "category": "News",
+    "country": "India",
+    "language": "Malayalam",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#0f766e"
+  },
+  {
+    "id": "tv9-kannada-in",
+    "name": "TV9 Kannada",
+    "category": "News",
+    "country": "India",
+    "language": "Kannada",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanjz8oi/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#ca8a04"
+  },
+  {
+    "id": "news18-kannada-in",
+    "name": "News18 Kannada",
+    "category": "News",
+    "country": "India",
+    "language": "Kannada",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#eab308"
+  },
+  {
+    "id": "abp-ananda-in",
+    "name": "ABP Ananda",
+    "category": "News",
+    "country": "India",
+    "language": "Bengali",
+    "streamUrl": "https://abplivetv.akamaized.net/hls/live/2043012/bengali/master.m3u8",
+    "logo": "",
+    "accent": "#e11d48"
+  },
+  {
+    "id": "tv9-bangla-in",
+    "name": "TV9 Bangla",
+    "category": "News",
+    "country": "India",
+    "language": "Bengali",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9bangjz8/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#f43f5e"
+  },
+  {
+    "id": "abp-majha-in",
+    "name": "ABP Majha",
+    "category": "News",
+    "country": "India",
+    "language": "Marathi",
+    "streamUrl": "https://abplivetv.akamaized.net/hls/live/2043011/marathi/master.m3u8",
+    "logo": "",
+    "accent": "#f59e0b"
+  },
+  {
+    "id": "tv9-marathi-in",
+    "name": "TV9 Marathi",
+    "category": "News",
+    "country": "India",
+    "language": "Marathi",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marjz8/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#d97706"
+  },
+  {
+    "id": "ptc-news-in",
+    "name": "PTC News",
+    "category": "News",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://d12a2w23h31j8g.cloudfront.net/ptcnews/master.m3u8",
+    "logo": "",
+    "accent": "#9333ea"
+  },
+  {
+    "id": "abp-asmita-in",
+    "name": "ABP Asmita",
+    "category": "News",
+    "country": "India",
+    "language": "Gujarati",
+    "streamUrl": "https://abplivetv.akamaized.net/hls/live/2043013/gujarati/master.m3u8",
+    "logo": "",
+    "accent": "#84cc16"
+  },
+  {
+    "id": "tv9-gujarati-in",
+    "name": "TV9 Gujarati",
+    "category": "News",
+    "country": "India",
+    "language": "Gujarati",
+    "streamUrl": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9gujjz8/liveabr/playlist.m3u8",
+    "logo": "",
+    "accent": "#65a30d"
+  },
+  {
+    "id": "news18-odia-in",
+    "name": "News18 Odia",
+    "category": "News",
+    "country": "India",
+    "language": "Odia",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#06b6d4"
+  },
+  {
+    "id": "news18-assam-in",
+    "name": "News18 Assam North East",
+    "category": "News",
+    "country": "India",
+    "language": "Assamese",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#10b981"
+  },
+  {
+    "id": "news18-urdu-in",
+    "name": "News18 Urdu",
+    "category": "News",
+    "country": "India",
+    "language": "Urdu",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Urdu_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#059669"
+  },
+  {
+    "id": "news18-bihar-in",
+    "name": "News18 Bihar Jharkhand",
+    "category": "News",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8",
+    "logo": "",
+    "accent": "#ef4444"
+  },
+  {
+    "id": "dangal-tv-in",
+    "name": "Dangal TV",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://dangaltv.akamaized.net/hls/live/2039812/dangal/master.m3u8",
+    "logo": "",
+    "accent": "#e11d48"
+  },
+  {
+    "id": "dangal-2-in",
+    "name": "Dangal 2",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://dangaltv.akamaized.net/hls/live/2039813/dangal2/master.m3u8",
+    "logo": "",
+    "accent": "#f43f5e"
+  },
+  {
+    "id": "shemaroo-tv-in",
+    "name": "Shemaroo TV",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://shemaroo-live.akamaized.net/hls/live/2018881/shemarootv/master.m3u8",
+    "logo": "",
+    "accent": "#d97706"
+  },
+  {
+    "id": "ptc-punjabi-in",
+    "name": "PTC Punjabi",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://d12a2w23h31j8g.cloudfront.net/ptcpunjabi/master.m3u8",
+    "logo": "",
+    "accent": "#a855f7"
+  },
+  {
+    "id": "nazara-tv-in",
+    "name": "Nazara TV",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://epiconvh.s.llnwi.net/nazara/master.m3u8",
+    "logo": "",
+    "accent": "#ec4899"
+  },
+  {
+    "id": "ishara-tv-in",
+    "name": "Ishara TV",
+    "category": "Entertainment",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://epiconvh.s.llnwi.net/ishara/master.m3u8",
+    "logo": "",
+    "accent": "#db2777"
+  },
+  {
+    "id": "b4u-movies-in",
+    "name": "B4U Movies",
+    "category": "Movies",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8",
+    "logo": "",
+    "accent": "#f97316"
+  },
+  {
+    "id": "b4u-kadak-in",
+    "name": "B4U Kadak",
+    "category": "Movies",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8",
+    "logo": "",
+    "accent": "#ea580c"
+  },
+  {
+    "id": "b4u-bhojpuri-in",
+    "name": "B4U Bhojpuri",
+    "category": "Movies",
+    "country": "India",
+    "language": "Bhojpuri",
+    "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
+    "logo": "",
+    "accent": "#dc2626"
+  },
+  {
+    "id": "goldmines-in",
+    "name": "Goldmines",
+    "category": "Movies",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://goldmines-live.akamaized.net/hls/live/2034101/goldmines/master.m3u8",
+    "logo": "",
+    "accent": "#ca8a04"
+  },
+  {
+    "id": "shemaroo-umang-in",
+    "name": "Shemaroo Umang",
+    "category": "Movies",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://shemaroo-live.akamaized.net/hls/live/2018882/shemarooumang/master.m3u8",
+    "logo": "",
+    "accent": "#eab308"
+  },
+  {
+    "id": "pitaara-tv-in",
+    "name": "Pitaara TV",
+    "category": "Movies",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://d12a2w23h31j8g.cloudfront.net/pitaara/master.m3u8",
+    "logo": "",
+    "accent": "#7c3aed"
+  },
+  {
+    "id": "dd-sports-in",
+    "name": "DD Sports",
+    "category": "Sports",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://ddsports.pc.cdn.bitgravity.com/ddsports/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#16a34a"
+  },
+  {
+    "id": "dd-sports-hd-in",
+    "name": "DD Sports Hindi",
+    "category": "Sports",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://ddsportshd.pc.cdn.bitgravity.com/ddsportshd/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#15803d"
+  },
+  {
+    "id": "9xm-in",
+    "name": "9XM",
+    "category": "Music",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XM/9XM.isml/index.m3u8",
+    "logo": "",
+    "accent": "#ec4899"
+  },
+  {
+    "id": "9x-jalwa-in",
+    "name": "9X Jalwa",
+    "category": "Music",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Jalwa/9X_Jalwa.isml/index.m3u8",
+    "logo": "",
+    "accent": "#f472b6"
+  },
+  {
+    "id": "9x-tashan-in",
+    "name": "9X Tashan",
+    "category": "Music",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Tashan/9X_Tashan.isml/index.m3u8",
+    "logo": "",
+    "accent": "#c026d3"
+  },
+  {
+    "id": "9x-jhakaas-in",
+    "name": "9X Jhakaas",
+    "category": "Music",
+    "country": "India",
+    "language": "Marathi",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Jhakaas/9X_Jhakaas.isml/index.m3u8",
+    "logo": "",
+    "accent": "#a21caf"
+  },
+  {
+    "id": "b4u-music-in",
+    "name": "B4U Music",
+    "category": "Music",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8",
+    "logo": "",
+    "accent": "#e879f9"
+  },
+  {
+    "id": "mastiii-in",
+    "name": "Mastiii",
+    "category": "Music",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/Mastiii/Mastiii.isml/index.m3u8",
+    "logo": "",
+    "accent": "#d946ef"
+  },
+  {
+    "id": "zoom-in",
+    "name": "Zoom",
+    "category": "Music",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://zoomtv-live.akamaized.net/hls/live/2017242/zoom/index.m3u8",
+    "logo": "",
+    "accent": "#9333ea"
+  },
+  {
+    "id": "ptc-music-in",
+    "name": "PTC Music",
+    "category": "Music",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://d12a2w23h31j8g.cloudfront.net/ptcmusic/master.m3u8",
+    "logo": "",
+    "accent": "#7e22ce"
+  },
+  {
+    "id": "gubbare-tv-in",
+    "name": "Gubbare TV",
+    "category": "Kids",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://epiconvh.s.llnwi.net/gubbare/master.m3u8",
+    "logo": "",
+    "accent": "#38bdf8"
+  },
+  {
+    "id": "etv-bal-bharat-in",
+    "name": "ETV Bal Bharat",
+    "category": "Kids",
+    "country": "India",
+    "language": "Telugu",
+    "streamUrl": "https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/ETV_Bal_Bharat/ETV_Bal_Bharat.isml/index.m3u8",
+    "logo": "",
+    "accent": "#f59e0b"
+  },
+  {
+    "id": "aastha-tv-in",
+    "name": "Aastha TV",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/playlist.m3u8",
+    "logo": "",
+    "accent": "#f59e0b"
+  },
+  {
+    "id": "aastha-bhajan-in",
+    "name": "Aastha Bhajan",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8",
+    "logo": "",
+    "accent": "#d97706"
+  },
+  {
+    "id": "sanskar-tv-in",
+    "name": "Sanskar TV",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://d26b1c0a3k8e4f.cloudfront.net/sanskartv/master.m3u8",
+    "logo": "",
+    "accent": "#ea580c"
+  },
+  {
+    "id": "satsang-tv-in",
+    "name": "Satsang TV",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://d26b1c0a3k8e4f.cloudfront.net/satsangtv/master.m3u8",
+    "logo": "",
+    "accent": "#f97316"
+  },
+  {
+    "id": "mh1-shraddha-in",
+    "name": "MH1 Shraddha",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Punjabi",
+    "streamUrl": "https://cdn-mh1.akamaized.net/hls/live/2035401/shraddha/master.m3u8",
+    "logo": "",
+    "accent": "#ca8a04"
+  },
+  {
+    "id": "sadhna-tv-in",
+    "name": "Sadhna TV",
+    "category": "Devotional",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://sadhnaott.akamaized.net/hls/live/2036101/sadhnatv/master.m3u8",
+    "logo": "",
+    "accent": "#b45309"
+  },
+  {
+    "id": "swayam-prabha-01-in",
+    "name": "SWAYAM Prabha 01 (Vageesh)",
+    "category": "Education",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://swayamprabha.pc.cdn.bitgravity.com/sp01/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#4f46e5"
+  },
+  {
+    "id": "swayam-prabha-02-in",
+    "name": "SWAYAM Prabha 02 (Sanskriti)",
+    "category": "Education",
+    "country": "India",
+    "language": "English",
+    "streamUrl": "https://swayamprabha.pc.cdn.bitgravity.com/sp02/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#4338ca"
+  },
+  {
+    "id": "gyan-darshan-1-in",
+    "name": "DD Gyan Darshan 1",
+    "category": "Education",
+    "country": "India",
+    "language": "Hindi",
+    "streamUrl": "https://gyandarshan.pc.cdn.bitgravity.com/gd1/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#6366f1"
+  },
+  {
+    "id": "pmc-bharat-in",
+    "name": "Vande Gujarat 1",
+    "category": "Education",
+    "country": "India",
+    "language": "Gujarati",
+    "streamUrl": "https://vandegujarat.pc.cdn.bitgravity.com/vg1/live/playlist.m3u8",
+    "logo": "",
+    "accent": "#3730a3"
+  }
+]
