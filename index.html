@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Free TV Hub — Live Free-to-Air Indian TV</title>
+  <meta
+    name="description"
+    content="Watch free-to-air official Indian live TV channels across Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi, Punjabi, English, and more."
+  />
+  <meta name="theme-color" content="#090b10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="6" width="20" height="14" rx="2.5"></rect>
+            <path d="M8 2l4 4 4-4"></path>
+            <path d="M10 11l5 2.5L10 16v-5z" fill="currentColor" stroke="none"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>India Free TV Hub</h1>
+          <span class="brand-subtitle">Free-to-Air Indian TV · All Languages &amp; Categories</span>
+        </div>
+      </div>
+
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search channels, language, category..."
+          aria-label="Search channels"
+          autocomplete="off"
+        />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <button id="search-clear-btn" class="icon-btn search-clear" type="button" aria-label="Clear search" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="copy-m3u-btn" class="btn btn-secondary" type="button" title="Copy M3U playlist URL for VLC or IPTV apps">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"></path>
+          </svg>
+          <span>Copy M3U Playlist URL</span>
+        </button>
+        <a
+          id="download-m3u-link"
+          class="btn btn-primary"
+          href="./playlist.m3u"
+          download="playlist.m3u"
+          title="Download playlist.m3u"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path>
+            <path d="M7 10l5 5 5-5"></path>
+            <path d="M12 15V3"></path>
+          </svg>
+          <span>Download M3U</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Workspace Grid -->
+    <main class="workspace">
+      <!-- Video Stage & Now Playing -->
+      <section class="player-column" aria-label="Video player">
+        <div id="player-stage" class="player-stage">
+          <video
+            id="video-player"
+            controls
+            autoplay
+            playsinline
+            preload="auto"
+          ></video>
+
+          <!-- Loading Overlay -->
+          <div id="loading-overlay" class="player-overlay loading-overlay" hidden>
+            <div class="spinner" aria-hidden="true"></div>
+            <p id="loading-text">Connecting to live stream...</p>
+          </div>
+
+          <!-- Friendly Error / Fallback Banner -->
+          <div id="error-banner" class="player-overlay error-overlay" role="alert" hidden>
+            <div class="error-card">
+              <div class="error-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <h2 id="error-title">Stream unavailable</h2>
+              <p id="error-message">
+                This stream may be temporarily offline, blocked by browser CORS policy, or restricted in your region.
+              </p>
+              <div class="error-actions">
+                <button id="retry-btn" class="btn btn-primary" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M23 4v6h-6"></path>
+                    <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"></path>
+                  </svg>
+                  <span>Retry</span>
+                </button>
+                <a
+                  id="open-stream-link"
+                  class="btn btn-secondary"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Open stream URL</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Now-Playing Metadata Bar -->
+        <div class="now-playing">
+          <div class="now-playing-info">
+            <div id="now-playing-badge" class="channel-badge large" aria-hidden="true">TV</div>
+            <div class="now-playing-text">
+              <div class="title-row">
+                <h2 id="now-playing-title">Select a channel</h2>
+                <span id="live-badge" class="status-badge is-idle">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span id="live-badge-text">READY</span>
+                </span>
+              </div>
+              <div class="meta-chips">
+                <span id="meta-country" class="chip">—</span>
+                <span id="meta-category" class="chip">—</span>
+                <span id="meta-language" class="chip">—</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="now-playing-actions">
+            <button id="prev-channel-btn" class="icon-btn" type="button" title="Previous channel (↑)" aria-label="Previous channel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button id="next-channel-btn" class="icon-btn" type="button" title="Next channel (↓)" aria-label="Next channel">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <button
+              id="now-playing-fav-btn"
+              class="icon-btn fav-btn"
+              type="button"
+              title="Toggle favorite (F)"
+              aria-label="Toggle favorite"
+              aria-pressed="false"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              </svg>
+            </button>
+            <button id="copy-stream-btn" class="icon-btn" type="button" title="Copy direct stream URL" aria-label="Copy direct stream URL">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"></path>
+                <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"></path>
+              </svg>
+            </button>
+            <a
+              id="now-playing-open-link"
+              class="icon-btn"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open direct stream URL in new tab"
+              aria-label="Open direct stream URL in new tab"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Subtle Shortcuts & Stream Tip Bar -->
+        <div class="info-strip">
+          <div class="shortcuts">
+            <span><kbd>↑</kbd>/<kbd>↓</kbd> Channel</span>
+            <span><kbd>/</kbd> Search</span>
+            <span><kbd>F</kbd> Favorite</span>
+            <span><kbd>M</kbd> Mute</span>
+          </div>
+          <p class="m3u-hint">
+            Use <code id="footer-m3u-url">./playlist.m3u</code> in VLC or any IPTV app.
+          </p>
+        </div>
+      </section>
+
+      <!-- Channel Guide Sidebar -->
+      <aside class="guide-column" aria-label="Channel guide">
+        <div class="guide-header">
+          <div id="category-pills" class="category-pills" role="tablist" aria-label="Channel categories"></div>
+          <div class="guide-meta">
+            <span id="results-count">Loading channels...</span>
+            <select id="language-filter" class="language-select" aria-label="Filter by language">
+              <option value="All">All Languages</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="channel-list" class="channel-list" role="list"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p id="empty-state-title">No channels found</p>
+          <span id="empty-state-message">Try a different search term or switch categories/language.</span>
+          <button id="clear-filters-btn" class="btn btn-secondary btn-sm" type="button">Clear filters</button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>
+        India Free TV Hub indexes only official, free-to-air Indian public broadcaster HLS streams. Availability may vary by region or broadcaster uptime.
+      </p>
+      <a href="./playlist.m3u" download="playlist.m3u">playlist.m3u</a>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
