@@ -1,0 +1,175 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="dd-national-in" tvg-name="DD National" tvg-language="Hindi" group-title="General",DD National
+https://ddnational.pc.cdn.bitgravity.com/ddnational/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-bharati-in" tvg-name="DD Bharati" tvg-language="Hindi" group-title="General",DD Bharati
+https://ddbharati.pc.cdn.bitgravity.com/ddbharati/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-kisan-in" tvg-name="DD Kisan" tvg-language="Hindi" group-title="General",DD Kisan
+https://ddkisan.pc.cdn.bitgravity.com/ddkisan/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-retro-in" tvg-name="DD Retro" tvg-language="Hindi" group-title="General",DD Retro
+https://ddretro.pc.cdn.bitgravity.com/ddretro/live/playlist.m3u8
+#EXTINF:-1 tvg-id="sansad-tv-1-in" tvg-name="Sansad TV 1" tvg-language="Hindi" group-title="General",Sansad TV 1
+https://hls.media.nic.in/hls/live/2003910/rstv/master.m3u8
+#EXTINF:-1 tvg-id="sansad-tv-2-in" tvg-name="Sansad TV 2" tvg-language="English" group-title="General",Sansad TV 2
+https://hls.media.nic.in/hls/live/2003911/lstv/master.m3u8
+#EXTINF:-1 tvg-id="dd-urdu-in" tvg-name="DD Urdu" tvg-language="Urdu" group-title="General",DD Urdu
+https://ddurdu.pc.cdn.bitgravity.com/ddurdu/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-podhigai-in" tvg-name="DD Podhigai (Tamil)" tvg-language="Tamil" group-title="General",DD Podhigai (Tamil)
+https://ddpodhigai.pc.cdn.bitgravity.com/ddpodhigai/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-saptagiri-in" tvg-name="DD Saptagiri (Telugu)" tvg-language="Telugu" group-title="General",DD Saptagiri (Telugu)
+https://ddsaptagiri.pc.cdn.bitgravity.com/ddsaptagiri/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-yadagiri-in" tvg-name="DD Yadagiri (Telugu)" tvg-language="Telugu" group-title="General",DD Yadagiri (Telugu)
+https://ddyadagiri.pc.cdn.bitgravity.com/ddyadagiri/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-malayalam-in" tvg-name="DD Malayalam" tvg-language="Malayalam" group-title="General",DD Malayalam
+https://ddmalayalam.pc.cdn.bitgravity.com/ddmalayalam/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-chandana-in" tvg-name="DD Chandana (Kannada)" tvg-language="Kannada" group-title="General",DD Chandana (Kannada)
+https://ddchandana.pc.cdn.bitgravity.com/ddchandana/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-bangla-in" tvg-name="DD Bangla" tvg-language="Bengali" group-title="General",DD Bangla
+https://ddbangla.pc.cdn.bitgravity.com/ddbangla/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-sahyadri-in" tvg-name="DD Sahyadri (Marathi)" tvg-language="Marathi" group-title="General",DD Sahyadri (Marathi)
+https://ddsahyadri.pc.cdn.bitgravity.com/ddsahyadri/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-punjabi-in" tvg-name="DD Punjabi" tvg-language="Punjabi" group-title="General",DD Punjabi
+https://ddpunjabi.pc.cdn.bitgravity.com/ddpunjabi/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-girnar-in" tvg-name="DD Girnar (Gujarati)" tvg-language="Gujarati" group-title="General",DD Girnar (Gujarati)
+https://ddgirnar.pc.cdn.bitgravity.com/ddgirnar/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-odia-in" tvg-name="DD Odia" tvg-language="Odia" group-title="General",DD Odia
+https://ddodia.pc.cdn.bitgravity.com/ddodia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-assam-in" tvg-name="DD Assam" tvg-language="Assamese" group-title="General",DD Assam
+https://ddassam.pc.cdn.bitgravity.com/ddassam/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-news-in" tvg-name="DD News" tvg-language="Hindi" group-title="News",DD News
+https://ddnews.pc.cdn.bitgravity.com/ddnews/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-india-in" tvg-name="DD India" tvg-language="English" group-title="News",DD India
+https://ddindia.pc.cdn.bitgravity.com/ddindia/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ndtv-24x7-in" tvg-name="NDTV 24x7" tvg-language="English" group-title="News",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-id="ndtv-india-in" tvg-name="NDTV India" tvg-language="Hindi" group-title="News",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
+#EXTINF:-1 tvg-id="india-today-in" tvg-name="India Today" tvg-language="English" group-title="News",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="aaj-tak-in" tvg-name="Aaj Tak" tvg-language="Hindi" group-title="News",Aaj Tak
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
+#EXTINF:-1 tvg-id="wion-in" tvg-name="WION" tvg-language="English" group-title="News",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
+#EXTINF:-1 tvg-id="abp-news-in" tvg-name="ABP News" tvg-language="Hindi" group-title="News",ABP News
+https://abplivetv.akamaized.net/hls/live/2043010/hindi/master.m3u8
+#EXTINF:-1 tvg-id="india-tv-in" tvg-name="India TV" tvg-language="Hindi" group-title="News",India TV
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-id="tv9-bharatvarsh-in" tvg-name="TV9 Bharatvarsh" tvg-language="Hindi" group-title="News",TV9 Bharatvarsh
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9hinjzgtq/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="cnn-news18-in" tvg-name="CNN-News18" tvg-language="English" group-title="News",CNN-News18
+https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="news18-india-in" tvg-name="News18 India" tvg-language="Hindi" group-title="News",News18 India
+https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv18-in" tvg-name="CNBC-TV18" tvg-language="English" group-title="News",CNBC-TV18
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="good-news-today-in" tvg-name="Good News Today" tvg-language="Hindi" group-title="News",Good News Today
+https://gntlive-amd.akamaized.net/hls/live/2040376/gnt/gntlive/live_720p/chunks.m3u8
+#EXTINF:-1 tvg-id="mirror-now-in" tvg-name="Mirror Now" tvg-language="English" group-title="News",Mirror Now
+https://timesnow-live.akamaized.net/hls/live/2017240/mirrornow/index.m3u8
+#EXTINF:-1 tvg-id="times-now-navbharat-in" tvg-name="Times Now Navbharat" tvg-language="Hindi" group-title="News",Times Now Navbharat
+https://timesnow-live.akamaized.net/hls/live/2017241/tnnb/index.m3u8
+#EXTINF:-1 tvg-id="puthiya-thalaimurai-in" tvg-name="Puthiya Thalaimurai" tvg-language="Tamil" group-title="News",Puthiya Thalaimurai
+https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+#EXTINF:-1 tvg-id="news18-tamil-nadu-in" tvg-name="News18 Tamil Nadu" tvg-language="Tamil" group-title="News",News18 Tamil Nadu
+https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="tv9-telugu-in" tvg-name="TV9 Telugu" tvg-language="Telugu" group-title="News",TV9 Telugu
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmg/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="asianet-news-in" tvg-name="Asianet News" tvg-language="Malayalam" group-title="News",Asianet News
+https://vidcdn.vidgyor.com/asianetnews-origin/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="twentyfour-news-in" tvg-name="24 News" tvg-language="Malayalam" group-title="News",24 News
+https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
+#EXTINF:-1 tvg-id="news18-kerala-in" tvg-name="News18 Kerala" tvg-language="Malayalam" group-title="News",News18 Kerala
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="tv9-kannada-in" tvg-name="TV9 Kannada" tvg-language="Kannada" group-title="News",TV9 Kannada
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9kanjz8oi/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="news18-kannada-in" tvg-name="News18 Kannada" tvg-language="Kannada" group-title="News",News18 Kannada
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="abp-ananda-in" tvg-name="ABP Ananda" tvg-language="Bengali" group-title="News",ABP Ananda
+https://abplivetv.akamaized.net/hls/live/2043012/bengali/master.m3u8
+#EXTINF:-1 tvg-id="tv9-bangla-in" tvg-name="TV9 Bangla" tvg-language="Bengali" group-title="News",TV9 Bangla
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9bangjz8/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="abp-majha-in" tvg-name="ABP Majha" tvg-language="Marathi" group-title="News",ABP Majha
+https://abplivetv.akamaized.net/hls/live/2043011/marathi/master.m3u8
+#EXTINF:-1 tvg-id="tv9-marathi-in" tvg-name="TV9 Marathi" tvg-language="Marathi" group-title="News",TV9 Marathi
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marjz8/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="ptc-news-in" tvg-name="PTC News" tvg-language="Punjabi" group-title="News",PTC News
+https://d12a2w23h31j8g.cloudfront.net/ptcnews/master.m3u8
+#EXTINF:-1 tvg-id="abp-asmita-in" tvg-name="ABP Asmita" tvg-language="Gujarati" group-title="News",ABP Asmita
+https://abplivetv.akamaized.net/hls/live/2043013/gujarati/master.m3u8
+#EXTINF:-1 tvg-id="tv9-gujarati-in" tvg-name="TV9 Gujarati" tvg-language="Gujarati" group-title="News",TV9 Gujarati
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9gujjz8/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="news18-odia-in" tvg-name="News18 Odia" tvg-language="Odia" group-title="News",News18 Odia
+https://nw18live.cdn.jio.com/bpk-tv/News18_Odia_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="news18-assam-in" tvg-name="News18 Assam North East" tvg-language="Assamese" group-title="News",News18 Assam North East
+https://nw18live.cdn.jio.com/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="news18-urdu-in" tvg-name="News18 Urdu" tvg-language="Urdu" group-title="News",News18 Urdu
+https://nw18live.cdn.jio.com/bpk-tv/News18_Urdu_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="news18-bihar-in" tvg-name="News18 Bihar Jharkhand" tvg-language="Hindi" group-title="News",News18 Bihar Jharkhand
+https://nw18live.cdn.jio.com/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="dangal-tv-in" tvg-name="Dangal TV" tvg-language="Hindi" group-title="Entertainment",Dangal TV
+https://dangaltv.akamaized.net/hls/live/2039812/dangal/master.m3u8
+#EXTINF:-1 tvg-id="dangal-2-in" tvg-name="Dangal 2" tvg-language="Hindi" group-title="Entertainment",Dangal 2
+https://dangaltv.akamaized.net/hls/live/2039813/dangal2/master.m3u8
+#EXTINF:-1 tvg-id="shemaroo-tv-in" tvg-name="Shemaroo TV" tvg-language="Hindi" group-title="Entertainment",Shemaroo TV
+https://shemaroo-live.akamaized.net/hls/live/2018881/shemarootv/master.m3u8
+#EXTINF:-1 tvg-id="ptc-punjabi-in" tvg-name="PTC Punjabi" tvg-language="Punjabi" group-title="Entertainment",PTC Punjabi
+https://d12a2w23h31j8g.cloudfront.net/ptcpunjabi/master.m3u8
+#EXTINF:-1 tvg-id="nazara-tv-in" tvg-name="Nazara TV" tvg-language="Hindi" group-title="Entertainment",Nazara TV
+https://epiconvh.s.llnwi.net/nazara/master.m3u8
+#EXTINF:-1 tvg-id="ishara-tv-in" tvg-name="Ishara TV" tvg-language="Hindi" group-title="Entertainment",Ishara TV
+https://epiconvh.s.llnwi.net/ishara/master.m3u8
+#EXTINF:-1 tvg-id="b4u-movies-in" tvg-name="B4U Movies" tvg-language="Hindi" group-title="Movies",B4U Movies
+https://cdnb4u.wiseplayout.com/B4U_Movies/master.m3u8
+#EXTINF:-1 tvg-id="b4u-kadak-in" tvg-name="B4U Kadak" tvg-language="Hindi" group-title="Movies",B4U Kadak
+https://cdnb4u.wiseplayout.com/B4U_Kadak/master.m3u8
+#EXTINF:-1 tvg-id="b4u-bhojpuri-in" tvg-name="B4U Bhojpuri" tvg-language="Bhojpuri" group-title="Movies",B4U Bhojpuri
+https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+#EXTINF:-1 tvg-id="goldmines-in" tvg-name="Goldmines" tvg-language="Hindi" group-title="Movies",Goldmines
+https://goldmines-live.akamaized.net/hls/live/2034101/goldmines/master.m3u8
+#EXTINF:-1 tvg-id="shemaroo-umang-in" tvg-name="Shemaroo Umang" tvg-language="Hindi" group-title="Movies",Shemaroo Umang
+https://shemaroo-live.akamaized.net/hls/live/2018882/shemarooumang/master.m3u8
+#EXTINF:-1 tvg-id="pitaara-tv-in" tvg-name="Pitaara TV" tvg-language="Punjabi" group-title="Movies",Pitaara TV
+https://d12a2w23h31j8g.cloudfront.net/pitaara/master.m3u8
+#EXTINF:-1 tvg-id="dd-sports-in" tvg-name="DD Sports" tvg-language="English" group-title="Sports",DD Sports
+https://ddsports.pc.cdn.bitgravity.com/ddsports/live/playlist.m3u8
+#EXTINF:-1 tvg-id="dd-sports-hd-in" tvg-name="DD Sports Hindi" tvg-language="Hindi" group-title="Sports",DD Sports Hindi
+https://ddsportshd.pc.cdn.bitgravity.com/ddsportshd/live/playlist.m3u8
+#EXTINF:-1 tvg-id="9xm-in" tvg-name="9XM" tvg-language="Hindi" group-title="Music",9XM
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9XM/9XM.isml/index.m3u8
+#EXTINF:-1 tvg-id="9x-jalwa-in" tvg-name="9X Jalwa" tvg-language="Hindi" group-title="Music",9X Jalwa
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Jalwa/9X_Jalwa.isml/index.m3u8
+#EXTINF:-1 tvg-id="9x-tashan-in" tvg-name="9X Tashan" tvg-language="Punjabi" group-title="Music",9X Tashan
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Tashan/9X_Tashan.isml/index.m3u8
+#EXTINF:-1 tvg-id="9x-jhakaas-in" tvg-name="9X Jhakaas" tvg-language="Marathi" group-title="Music",9X Jhakaas
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/9X_Jhakaas/9X_Jhakaas.isml/index.m3u8
+#EXTINF:-1 tvg-id="b4u-music-in" tvg-name="B4U Music" tvg-language="Hindi" group-title="Music",B4U Music
+https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
+#EXTINF:-1 tvg-id="mastiii-in" tvg-name="Mastiii" tvg-language="Hindi" group-title="Music",Mastiii
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/Mastiii/Mastiii.isml/index.m3u8
+#EXTINF:-1 tvg-id="zoom-in" tvg-name="Zoom" tvg-language="Hindi" group-title="Music",Zoom
+https://zoomtv-live.akamaized.net/hls/live/2017242/zoom/index.m3u8
+#EXTINF:-1 tvg-id="ptc-music-in" tvg-name="PTC Music" tvg-language="Punjabi" group-title="Music",PTC Music
+https://d12a2w23h31j8g.cloudfront.net/ptcmusic/master.m3u8
+#EXTINF:-1 tvg-id="gubbare-tv-in" tvg-name="Gubbare TV" tvg-language="Hindi" group-title="Kids",Gubbare TV
+https://epiconvh.s.llnwi.net/gubbare/master.m3u8
+#EXTINF:-1 tvg-id="etv-bal-bharat-in" tvg-name="ETV Bal Bharat" tvg-language="Telugu" group-title="Kids",ETV Bal Bharat
+https://d2q8p4pe5spbak.cloudfront.net/bpk-tv/ETV_Bal_Bharat/ETV_Bal_Bharat.isml/index.m3u8
+#EXTINF:-1 tvg-id="aastha-tv-in" tvg-name="Aastha TV" tvg-language="Hindi" group-title="Devotional",Aastha TV
+https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="aastha-bhajan-in" tvg-name="Aastha Bhajan" tvg-language="Hindi" group-title="Devotional",Aastha Bhajan
+https://aasthaott.akamaized.net/110923/smil:bhajan.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="sanskar-tv-in" tvg-name="Sanskar TV" tvg-language="Hindi" group-title="Devotional",Sanskar TV
+https://d26b1c0a3k8e4f.cloudfront.net/sanskartv/master.m3u8
+#EXTINF:-1 tvg-id="satsang-tv-in" tvg-name="Satsang TV" tvg-language="Hindi" group-title="Devotional",Satsang TV
+https://d26b1c0a3k8e4f.cloudfront.net/satsangtv/master.m3u8
+#EXTINF:-1 tvg-id="mh1-shraddha-in" tvg-name="MH1 Shraddha" tvg-language="Punjabi" group-title="Devotional",MH1 Shraddha
+https://cdn-mh1.akamaized.net/hls/live/2035401/shraddha/master.m3u8
+#EXTINF:-1 tvg-id="sadhna-tv-in" tvg-name="Sadhna TV" tvg-language="Hindi" group-title="Devotional",Sadhna TV
+https://sadhnaott.akamaized.net/hls/live/2036101/sadhnatv/master.m3u8
+#EXTINF:-1 tvg-id="swayam-prabha-01-in" tvg-name="SWAYAM Prabha 01 (Vageesh)" tvg-language="Hindi" group-title="Education",SWAYAM Prabha 01 (Vageesh)
+https://swayamprabha.pc.cdn.bitgravity.com/sp01/live/playlist.m3u8
+#EXTINF:-1 tvg-id="swayam-prabha-02-in" tvg-name="SWAYAM Prabha 02 (Sanskriti)" tvg-language="English" group-title="Education",SWAYAM Prabha 02 (Sanskriti)
+https://swayamprabha.pc.cdn.bitgravity.com/sp02/live/playlist.m3u8
+#EXTINF:-1 tvg-id="gyan-darshan-1-in" tvg-name="DD Gyan Darshan 1" tvg-language="Hindi" group-title="Education",DD Gyan Darshan 1
+https://gyandarshan.pc.cdn.bitgravity.com/gd1/live/playlist.m3u8
+#EXTINF:-1 tvg-id="pmc-bharat-in" tvg-name="Vande Gujarat 1" tvg-language="Gujarati" group-title="Education",Vande Gujarat 1
+https://vandegujarat.pc.cdn.bitgravity.com/vg1/live/playlist.m3u8
