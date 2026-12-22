@@ -52,3 +52,20 @@ Then visit `http://localhost:8080`. (Opening `index.html` directly via `file://`
 ## Content & Legal Note
 
 This project includes **only official, free-to-air public broadcaster streams** that are publicly distributed over HTTPS HLS (`.m3u8`). It contains **no pirated streams, no scraped pay-TV feeds, and no DRM bypasses**. Stream availability depends on each broadcaster and may vary by region.
+
+## Direct Links
+
+**Live Browser Player (GitHub Pages):**
+
+```text
+https://salmankaran24-ship-it.github.io/india-free-tv-hub/
+```
+
+Open directly: [https://salmankaran24-ship-it.github.io/india-free-tv-hub/](https://salmankaran24-ship-it.github.io/india-free-tv-hub/)
+
+**Raw M3U Playlist (for VLC / IPTV Apps):**
+
+```text
+https://raw.githubusercontent.com/salmankaran24-ship-it/india-free-tv-hub/main/playlist.m3u
+```
+
